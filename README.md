@@ -1,11 +1,10 @@
-# 🧩 Tres en ratlla
+# Tres en ratlla
 
-## 👥 Autors
-- Nom 1  
-- Nom 2  
-- Nom 3  
+## Autors
+- Marcel
+- Carlos
 
-## 🎮 Descripció del funcionament
+## Descripció del funcionament
 El joc de **tres en ratlla** és un joc clàssic per a dos jugadors (X i O).  
 L’objectiu és aconseguir col·locar tres marques iguals en línia (horitzontal, vertical o diagonal) en un tauler de 3x3.  
 
@@ -13,9 +12,8 @@ El programa:
 1. Mostra el tauler inicial buit.  
 2. Alterna els torns entre els dos jugadors.  
 3. Comprova després de cada jugada si hi ha un guanyador o si el tauler és ple (empat).  
-4. Mostra el resultat final i ofereix la possibilitat de tornar a jugar.  
 
-## 🧠 Esquema del disseny descendent
+## Esquema del disseny descendent
 
 **Programa principal**
 - Inicialitzar el joc  
@@ -27,14 +25,12 @@ El programa:
   - Comprovar si hi ha guanyador  
 - Mostrar el resultat final  
 
-## 🧩 Repartiment de tasques
+## Repartiment de tasques
 
-| Membre | Tasca principal | Detalls |
-|--------|-----------------|----------|
-| Nom 1 | Lògica del joc | Implementació de comprovació de guanyador i empat |
-| Nom 2 | Interfície i entrada d’usuari | Mostrar el tauler i demanar les jugades |
-| Nom 3 | Estructura i integració | Programa principal i crida de funcions |
+| Membre | Tasques principals | Detalls |
+|--------|--------------------|----------|
+| **Marcel** | Control del joc i interacció amb l’usuari | Implementació de la funció principal `jugarPartida()`, gestió dels torns, validació de jugades i mostra del resultat final. Ha definit aquestes funcions al fitxer `marcel.h`. |
+| **Carlos** | Lògica interna i gestió del tauler | Creació i manteniment del tauler (`inicializarTablero()`, `mostrarTablero()`), canvi de torn (`cambiarTurno()`), comprovació de guanyador (`hayGanador()`) i detecció d’empat (`tableroLleno()`). Ha definit aquestes funcions al fitxer `carlos.h`. |
+
 
 ---
-
-💡 **Nota:** El projecte pot implementar-se en qualsevol llenguatge de programació (Python, C++, Java...) seguint aquesta estructura modular.
